@@ -1,0 +1,2 @@
+casos_avaluats,TP,FN,FP,TN,MAE_posicio_m,accuracy,precision,recall,specificity,f1_score,temps_antelacio_s,temps_total_s,latencia_ms_vehicle,emissions_co2_kg,pes_mig_CV,pes_mig_CTRV,pes_mig_CTRA
+2367,218,967,62,1120,5.756,0.5653,0.7786,0.184,0.9475,0.2976,0.97,55.73,11.772,8.6e-05,0.487,0.22,0.29
