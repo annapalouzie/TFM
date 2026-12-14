@@ -12,12 +12,17 @@ Anna Palouzié Benedé
 ## Estructura del repositori
 
 L'estructura del repositori és la següent:
+- output:
+  - prediccions_detall_test.csv
+  - resum_comparativa_horitzons.csv
+  - resum_metriques_imm.csv
 - 01_EDA_neteja.ipynb
 - 02_Map_Matching.ipynb
 - 03_risc_validacio.ipynb
 - LICENSE
 - requirements.txt
 
+01_EDA_neteja.ipynb, 02_Map_Matching.ipynb i 03_risc_validacio.ipynb són els 3 fitxers de codi. A la carpeta `output` es troben els fitxers de sortida del Notebook 03_risc_validacio.ipynb.
 
 
 
