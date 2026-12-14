@@ -3,7 +3,7 @@
 
 Aquest projecte és un Treball Final del Màster de Ciència de Dades de la UOC. L'objectiu d'aquest treball és crear un sistema d'alertes per risc de col·lisió entre vehicles propers.
 
-Aquest projecte ha estat realitzat amb Kaggle.
+Aquest projecte ha estat realitzat a l'entorn de Kaggle. Tant el conjunt de dades original com els fitxers processats són públics i es descarreguen automàticament mitjançant kagglehub des del repositori del dataset https://www.kaggle.com/datasets/annapalouzi/bcn-sumo-net.
 ## Autora
 
 Anna Palouzié Benedé
